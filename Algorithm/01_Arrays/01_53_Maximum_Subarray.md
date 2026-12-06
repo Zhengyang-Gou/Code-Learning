@@ -1,3 +1,18 @@
+---
+order: 1
+id: 53
+title: 最大子数组和
+stage: 一、数组与基础算法
+module: 01_Arrays · 普通数组
+difficulty: 中等
+round1: true
+round2: false
+round3: false
+url: https://leetcode.cn/problems/maximum-subarray/
+tags:
+  - hot100
+---
+
 # 53. 最大子数组和
 
 - **链接**：[力扣 53](https://leetcode.cn/problems/maximum-subarray/)

@@ -1,3 +1,18 @@
+---
+order: 3
+id: 189
+title: 轮转数组
+stage: 一、数组与基础算法
+module: 01_Arrays · 普通数组
+difficulty: 中等
+round1: true
+round2: false
+round3: false
+url: https://leetcode.cn/problems/rotate-array/
+tags:
+  - hot100
+---
+
 # 189. 轮转数组
 
 - **链接**：[力扣 189](https://leetcode.cn/problems/rotate-array/)

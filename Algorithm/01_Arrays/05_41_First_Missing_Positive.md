@@ -1,3 +1,18 @@
+---
+order: 5
+id: 41
+title: 缺失的第一个正数
+stage: 一、数组与基础算法
+module: 01_Arrays · 普通数组
+difficulty: 困难
+round1: true
+round2: false
+round3: false
+url: https://leetcode.cn/problems/first-missing-positive/
+tags:
+  - hot100
+---
+
 # 41. 缺失的第一个正数
 
 - **链接**：[力扣 41](https://leetcode.cn/problems/first-missing-positive/)

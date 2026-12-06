@@ -1,3 +1,18 @@
+---
+order: 2
+id: 56
+title: 合并区间
+stage: 一、数组与基础算法
+module: 01_Arrays · 普通数组
+difficulty: 中等
+round1: true
+round2: false
+round3: false
+url: https://leetcode.cn/problems/merge-intervals/
+tags:
+  - hot100
+---
+
 # 56. 合并区间
 
 - **链接**：[力扣 56](https://leetcode.cn/problems/merge-intervals/)

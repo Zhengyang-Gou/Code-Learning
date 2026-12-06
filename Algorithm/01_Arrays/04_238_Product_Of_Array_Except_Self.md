@@ -1,3 +1,18 @@
+---
+order: 4
+id: 238
+title: 除自身以外数组的乘积
+stage: 一、数组与基础算法
+module: 01_Arrays · 普通数组
+difficulty: 中等
+round1: true
+round2: false
+round3: false
+url: https://leetcode.cn/problems/product-of-array-except-self/
+tags:
+  - hot100
+---
+
 # 238. 除自身以外数组的乘积
 
 - **链接**：[力扣 238](https://leetcode.cn/problems/product-of-array-except-self/)

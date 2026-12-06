@@ -1,3 +1,18 @@
+---
+order: 0
+id: 0
+title: 题目名称
+stage: 一、数组与基础算法
+module: 01_Arrays · 普通数组
+difficulty: 中等
+round1: false
+round2: false
+round3: false
+url: https://leetcode.cn/problems/slug/
+tags:
+  - hot100
+---
+
 # 题号. 题目名称
 
 - **链接**：[力扣 题号](https://leetcode.cn/problems/slug/)
