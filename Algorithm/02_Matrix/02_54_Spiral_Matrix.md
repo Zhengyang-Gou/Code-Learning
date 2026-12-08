@@ -5,7 +5,7 @@ title: 螺旋矩阵
 stage: 一、数组与基础算法
 module: 02_Matrix · 矩阵
 difficulty: 中等
-round1: false
+round1: true
 round2: false
 round3: false
 url: https://leetcode.cn/problems/spiral-matrix/
@@ -76,36 +76,44 @@ tags:
 
 ## 代码实现（Python）
 ```python
-class Solution:
-    def spiralOrder(self, matrix: list[list[int]]) -> list[int]:
-        m, n = len(matrix), len(matrix[0])
-        top, bottom, left, right = 0, m - 1, 0, n - 1
-        res: list[int] = []
+def spiralOrder(matrix: list[list[int]]) -> list[int]:
+    if not matrix or not matrix[0]:
+        return []
 
-        while top <= bottom and left <= right:
-            # 1. 从左到右遍历上边界
-            for j in range(left, right + 1):
-                res.append(matrix[top][j])
-            top += 1
+    res = []
+    top, bottom = 0, len(matrix) - 1
+    left, right = 0, len(matrix[0]) - 1
 
-            # 2. 从上到下遍历右边界
-            for i in range(top, bottom + 1):
-                res.append(matrix[i][right])
-            right -= 1
+    while True:
+        # 1. 从左到右遍历上边界
+        for j in range(left, right + 1):
+            res.append(matrix[top][j])
+        top += 1
+        if top > bottom:
+            break
 
-            # 3. 从右到左遍历下边界（确保还有剩余行）
-            if top <= bottom:
-                for j in range(right, left - 1, -1):
-                    res.append(matrix[bottom][j])
-                bottom -= 1
+        # 2. 从上到下遍历右边界
+        for i in range(top, bottom + 1):
+            res.append(matrix[i][right])
+        right -= 1
+        if left > right:
+            break
 
-            # 4. 从下到上遍历左边界（确保还有剩余列）
-            if left <= right:
-                for i in range(bottom, top - 1, -1):
-                    res.append(matrix[i][left])
-                left += 1
+        # 3. 从右到左遍历下边界
+        for j in range(right, left - 1, -1):
+            res.append(matrix[bottom][j])
+        bottom -= 1
+        if top > bottom:
+            break
 
-        return res
+        # 4. 从下到上遍历左边界
+        for i in range(bottom, top - 1, -1):
+            res.append(matrix[i][left])
+        left += 1
+        if left > right:
+            break
+
+    return res
 ```
 
 - **时间复杂度**：$O(mn)$，矩阵中的每个元素恰好被访问一次。
