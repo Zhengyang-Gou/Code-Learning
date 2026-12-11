@@ -5,7 +5,7 @@ title: 搜索二维矩阵
 stage: 一、数组与基础算法
 module: 03_Binary_Search · 二分查找
 difficulty: 中等
-round1: false
+round1: true
 round2: false
 round3: false
 url: https://leetcode.cn/problems/search-a-2d-matrix/

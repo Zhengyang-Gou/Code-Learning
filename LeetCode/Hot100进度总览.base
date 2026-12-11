@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("Algorithm")
+    - file.inFolder("LeetCode")
     - file.hasTag("hot100")
     - order > 0
 formulas:
